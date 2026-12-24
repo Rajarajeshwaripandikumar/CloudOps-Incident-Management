@@ -289,3 +289,22 @@ Add screenshots of the actual running application:
 ## Project Status
 
 Developed for the Frigga Cloud Labs Developer Intern Assessment.
+## Screenshots
+
+### Dashboard and Analytics
+![Dashboard](screenshots/Dashboard.png)
+
+### Incident Listing
+![Incidents](screenshots/Incidents.png)
+
+### Create Incident
+![Create Incident](screenshots/Create-Incidents.png)
+
+### Incident Details
+![Incident Details](screenshots/Incident-Details.png)
+
+### Form Validation
+![Mandatory Fields](screenshots/Mandatory%20Fields.png)
+
+### Incident Overview
+![Incident Overview](screenshots/Overview-%20Incidents.png)
