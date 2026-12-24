@@ -56,6 +56,7 @@ cloudops/
 |   |   |-- components/
 |   |   |-- pages/
 |   |   `-- ...
+|   |-- .env.example
 |   `-- package.json
 |
 |-- server/
@@ -87,18 +88,18 @@ cloudops/
 
 ```cmd
 git clone YOUR_PUBLIC_GITHUB_REPOSITORY_URL
-cd cloudops
+cd YOUR_REPOSITORY_FOLDER
 ```
 
 ### 2. Configure the backend environment
 
-From the project root, run:
+From the project root:
 
 ```cmd
 copy .env.example server\.env
 ```
 
-Update `server\.env` with your MongoDB connection string and a secure JWT secret.
+Update `server\.env` with your MongoDB connection string.
 
 Example:
 
@@ -107,10 +108,7 @@ PORT=5000
 NODE_ENV=development
 CLIENT_URL=http://localhost:5173
 MONGODB_URI=your_mongodb_connection_string
-
 ```
-
-Never commit real credentials or environment files.
 
 ### 3. Install backend dependencies
 
@@ -119,27 +117,28 @@ cd server
 npm install
 ```
 
-### 4. Install frontend dependencies
+### 4. Configure and install frontend dependencies
 
 Open another CMD terminal at the project root:
 
 ```cmd
-cd /d C:\path\to\cloudops\client
+cd client
+copy .env.example .env
 npm install
 ```
 
-Create `client\.env` with:
+The frontend environment template contains:
 
 ```env
 VITE_API_URL=http://localhost:5000/api/v1
 ```
 
-Replace the example path above with your actual project path.
-
 ### 5. Start the backend
 
+In a terminal:
+
 ```cmd
-cd /d C:\path\to\cloudops\server
+cd server
 npm run dev
 ```
 
@@ -150,7 +149,7 @@ Backend URL: `http://localhost:5000`
 In another terminal:
 
 ```cmd
-cd /d C:\path\to\cloudops\client
+cd client
 npm run dev
 ```
 
@@ -279,7 +278,7 @@ Four development activities were completed:
 
 ## Screenshots
 
-Add screenshots of the actual running application before submission:
+Add screenshots of the actual running application:
 
 - Dashboard and analytics.
 - Incident listing.
